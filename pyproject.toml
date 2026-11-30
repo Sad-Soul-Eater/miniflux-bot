@@ -5,7 +5,7 @@ requires-python = ">=3.14"
 dependencies = [
     "aiogram==3.34.0",
     "aiosqlite==0.22.1",
-    "miniflux==1.1.6",
+    "miniflux==1.2.0",
     "psycopg-pool==3.3.3",
     "psycopg[binary]==3.3.9",
     "python-dotenv==1.2.4",
