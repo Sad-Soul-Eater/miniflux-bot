@@ -6,7 +6,7 @@ dependencies = [
     "aiogram==3.34.0",
     "aiosqlite==0.22.1",
     "miniflux==1.2.0",
-    "psycopg-pool==3.3.3",
+    "psycopg-pool==3.3.4",
     "psycopg[binary]==3.3.9",
     "python-dotenv==1.2.4",
     "requests==2.34.2",
